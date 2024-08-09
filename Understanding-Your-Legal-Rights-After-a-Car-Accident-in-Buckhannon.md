@@ -29,14 +29,15 @@ Understanding these rights and how to assert them is vital. Consulting with a ca
 ## Steps to Take After an Accident
 
 After a car accident, following these steps can help ensure your safety and strengthen your case:
-Ensure Safety: Check for injuries and call emergency services if needed. Make sure everyone is out of harm’s way.
-Document the Scene:
+
+**Ensure Safety:** Check for injuries and call emergency services if needed. Make sure everyone is out of harm’s way.
+**Document the Scene:**
 Take clear photos of the accident site, vehicle damage, and any visible injuries.
 Exchange contact and insurance information with the other party.
 Gather contact details from any witnesses.
-Seek Medical Attention: Even if you don’t feel injured, see a doctor to rule out hidden injuries. Keep detailed records of all medical visits and treatments.
-Report the Accident: Notify your insurance company promptly. Provide them with accurate information and documentation to support your claim.
-Consult a Car Accident Attorney:
+**Seek Medical Attention:** Even if you don’t feel injured, see a doctor to rule out hidden injuries. Keep detailed records of all medical visits and treatments.
+**Report the Accident: **Notify your insurance company promptly. Provide them with accurate information and documentation to support your claim.
+**Consult a Car Accident Attorney:**
 A lawyer can help navigate the legal process and protect your rights.
 They assist with handling documentation, negotiating with insurance companies, and ensuring you receive fair compensation.
 Following these steps not only helps in managing the immediate aftermath but also ensures you’re prepared for any legal proceedings.
